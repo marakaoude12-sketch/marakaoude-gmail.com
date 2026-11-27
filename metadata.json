@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Oude Mill Stadium Live",
+  "description": "BGLACHAT est une plateforme numérique qui réunit communication, vidéos, créativité, partage et intelligence artificielle. Notre ambition est de rapprocher les personnes, valoriser les talents et rendre les technologies modernes accessibles à tous.\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
